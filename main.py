@@ -5,7 +5,7 @@ Writes one text message from a thirsty houseplant to its owner after a
 week without water, as a single line of at most 20 words.
 """
 
-LINE = "You turned me to the sun all week. Light is not a drink."
+LINE = "My new leaf unfurled this week. It asked for water. I lied."
 
 
 def check_gate(line: str) -> None:
