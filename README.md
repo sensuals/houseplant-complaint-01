@@ -9,10 +9,10 @@ its owner, after a week without water, to `/output/entry.txt`.
 
 ## The line
 
-> My new leaf unfurled this week. It asked for water. I lied.
+> Seven days dry. Your ice melted on my soil today. It did your job.
 
-59 bytes, 12 words. A new leaf opened during the dry week and asked the
-plant for water, and the plant admits it lied to its own leaf.
+66 bytes, 14 words. After a week without water, the owner's ice melted on
+the plant's soil and did the watering job the owner never did.
 
 ## Run it
 
