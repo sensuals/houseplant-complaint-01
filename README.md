@@ -11,7 +11,7 @@ its owner, after a week without water, to `/output/entry.txt`.
 
 > My new leaf unfurled this week. It asked for water. I lied.
 
-59 bytes, 13 words. A new leaf opened during the dry week and asked the
+59 bytes, 12 words. A new leaf opened during the dry week and asked the
 plant for water, and the plant admits it lied to its own leaf.
 
 ## Run it
